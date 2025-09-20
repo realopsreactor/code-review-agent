@@ -1,0 +1,25 @@
+# src/__init__.py
+"""AI Code Review Agent - Core modules"""
+
+__version__ = "1.0.0"
+__author__ = "AI Code Review Team"
+
+from .analyzer import ComplexityAnalyzer
+from .embedder import CodeEmbedder
+from .llm_reviewer import LLMReviewer
+
+__all__ = [
+    "ComplexityAnalyzer",
+    "CodeEmbedder", 
+    "LLMReviewer"
+]
+
+---
+
+# scripts/__init__.py
+"""Training and utility scripts for AI Code Review Agent"""
+
+---
+
+# tests/__init__.py
+"""Test suite for AI Code Review Agent"""
